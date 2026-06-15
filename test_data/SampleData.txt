@@ -1,0 +1,5 @@
+S001, Roshan Kawadkar, 21, 88.5, roshan@gmail.com
+S002, Amit Sharma, 20, 91.0, amit@gmail.com
+S003, Priya Patil, 19, 84.5, priya@gmail.com
+S004, Rahul Verma, 22, 79.0, rahul@gmail.com
+S005, Sneha Patil, 20, 95.5, sneha@gmail.com
